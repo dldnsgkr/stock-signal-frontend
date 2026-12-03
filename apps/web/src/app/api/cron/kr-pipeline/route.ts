@@ -3,8 +3,8 @@
 // 왜 GitHub 의 cron 이 아니라 여기서 쏘는가: GitHub schedule 은 8~10시간씩 늦게 도착해
 // KR 런이 한국 자정을 넘겨 시작했고, 그 시간엔 Yahoo 가 막 끝난 세션 봉을 거의 안 줘서
 // 11-02~04 세 세션이 연속으로 데이터 계약 게이트에 막혔다. Vercel Cron 은 지정한 1시간
-// 안에 실행된다(Hobby 기준). GitHub cron 은 보험으로 남아 있고, skip_if_recent 덕에 이 런이
-// 성공했으면 늦게 도착해도 같은 세션을 다시 채점하지 않는다.
+// 안에 실행된다(Hobby 기준). 백엔드의 GitHub schedule 은 2026-12-03 에 제거했다 —
+// skip_if_recent 는 수동 실행 직후 같은 세션을 다시 채점하지 않게 하는 안전장치다.
 //
 // 스케줄: apps/web/vercel.json (UTC 08:00~08:59 = KST 17시대, 평일)
 import { NextResponse } from 'next/server';
