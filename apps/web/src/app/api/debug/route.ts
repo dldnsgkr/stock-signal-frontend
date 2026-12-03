@@ -16,6 +16,7 @@ export async function GET() {
     LLM_MODEL: process.env.LLM_MODEL ?? null,
     LLM_API_KEY_len: (process.env.LLM_API_KEY ?? '').length,
     has_GITHUB_TOKEN: !!process.env.GITHUB_TOKEN,
+    CRON_SECRET_len: (process.env.CRON_SECRET ?? '').length,
     VERCEL_URL_set: !!process.env.VERCEL_URL,
     VERCEL_PROJECT_PRODUCTION_URL: process.env.VERCEL_PROJECT_PRODUCTION_URL ?? null,
     VERCEL_ENV: process.env.VERCEL_ENV ?? null,
