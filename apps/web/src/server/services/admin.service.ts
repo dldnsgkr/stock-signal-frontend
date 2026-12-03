@@ -136,7 +136,7 @@ export class AdminService {
     return {
       processes: [proc('pipeline (Actions)', pipe), proc('evaluate (Actions)', evalRuns)],
       memory: `서버리스 — 상시 서버 없음 (GitHub Actions 러너는 실행 때만 생성)`,
-      disk: `Neon DB 사용량 ${db?.size ?? '?'} / 무료 512MB`,
+      disk: `Neon DB 사용량 ${db?.size ?? '?'} / 무료 1GB`,
       uptime: '',
     };
   }
